@@ -1,5 +1,7 @@
 name = "livnium.lean"
-version = "0.1.0"
+version = "0.1.1"
+license = "LicenseRef-Livnium-Noncommercial-Research AND CC-BY-SA-4.0 AND CC-BY-NC-4.0"
+licenseFiles = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 defaultTargets = ["Livnium"]
 
 [leanOptions]

@@ -2,6 +2,8 @@
 
 A Lean 4 library from `ALL LIVNIUM/lean`. It includes proofs of reversible base-27 encoding, reconstruction of 27-way sum trees, and finite Ramsey coloring certificates.
 
+**Livnium's original code and proof scripts are available for noncommercial research only.** Commercial use requires separate prior written permission. Bundled third-party benchmark data carries its own terms. [Research license](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+
 ## Use the library
 
 With Lean 4.36.0, add this dependency to your project's `lakefile.toml` and run `lake update`.
@@ -10,7 +12,7 @@ With Lean 4.36.0, add this dependency to your project's `lakefile.toml` and run 
 [[require]]
 name = "livnium.lean"
 git = "https://github.com/chetanxpatil/livnium.lean.git"
-rev = "v0.1.0"
+rev = "v0.1.1"
 ```
 
 ```lean

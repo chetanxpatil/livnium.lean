@@ -1,0 +1,43 @@
+Livnium Noncommercial Research License 1.0
+
+Copyright (c) 2026 Chetan Patil
+
+Scope
+
+This license applies to Livnium's original proof scripts, software,
+documentation and other original material in livnium.lean ("the work"),
+including the same material in version 0.1.0.
+Third-party material is governed by its own terms. See THIRD_PARTY_NOTICES.md
+for the terms and attribution accompanying the benchmark data.
+
+Permission for research
+
+The copyright holders grant you a worldwide, royalty-free, nonexclusive
+license to use, run, copy, modify and share the work solely for noncommercial
+research. This includes checking proofs, testing hypotheses, extending the
+formalization and publishing research findings. Noncommercial research means
+investigation undertaken to advance knowledge without a commercial purpose.
+
+When sharing copies or modifications of the work, include this license and
+the copyright notices, identify your changes, and pass on the covered work
+under these same terms. In publications that use the work, credit
+"livnium.lean, Chetan Patil" and identify the version used.
+
+Commercial use
+
+Commercial use of the work is prohibited under this license. This includes
+selling or commercially licensing the work, incorporating it into a
+commercial product or service, and using it internally to develop, evaluate
+or improve a product or service intended for commercial advantage. Any use
+outside the research grant requires separate prior written permission from
+the relevant copyright holders.
+
+Other rights
+
+This license grants only the copyright permissions stated above. Rights that
+anyone may exercise independently under applicable law remain available.
+
+Warranty and liability
+
+The work is provided as is. To the extent permitted by law, the copyright
+holders disclaim warranties and liability for damages arising from its use.

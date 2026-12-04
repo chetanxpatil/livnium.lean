@@ -6,6 +6,8 @@ The March session preserved three complete Python source files as tool results, 
 
 ## Where the 94 answers went
 
+The SNLI sentence pairs and reference labels carry the Stanford NLP Group's CC BY-SA 4.0 license. [Source and attribution](THIRD_PARTY_NOTICES.md#stanford-natural-language-inference)
+
 | Gold class, 500 pairs each | March correct | Newer correct | Newer minus March |
 |---|---:|---:|---:|
 | Entailment | 318 | 348 | +30 |

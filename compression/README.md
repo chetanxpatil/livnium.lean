@@ -4,6 +4,8 @@
 
 ## Measured sizes
 
+The compressed hypotheses come from the Stanford NLP Group's SNLI corpus and carry its CC BY-SA 4.0 license. [Source and attribution](../THIRD_PARTY_NOTICES.md#stanford-natural-language-inference)
+
 | Method | Complete bytes on disk | Bits per original byte | Byte comparison |
 |---|---:|---:|---|
 | Order-four Witten–Bell, LWB1 | 86,728 | 1.782075 | Identical |
