@@ -1,0 +1,13 @@
+name = "livnium.lean"
+version = "0.1.0"
+defaultTargets = ["Livnium"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "Livnium"
+
+[[lean_exe]]
+name = "decodeLwb"
+root = "checks.DecodeLWB"
